@@ -74,6 +74,16 @@ function EmailIcon() {
     }).join(''))} />;
 }
 
+function XIcon() {
+  return <PixelLogo rows={Array.from({ length: 24 }, (_, y) =>
+    Array.from({ length: 24 }, (_, x) => {
+      if (y < 3 || y > 20) return '.';
+      const diagonal = 4 + Math.round((y - 3) * 13 / 17);
+      const cross = 20 - Math.round((y - 3) * 16 / 17);
+      return (x >= diagonal && x <= diagonal + 2) || x === cross ? '#' : '.';
+    }).join(''))} />;
+}
+
 function SubstackIcon() {
   return <PixelLogo rows={Array.from({ length: 24 }, (_, y) =>
     Array.from({ length: 24 }, (_, x) => {
@@ -99,6 +109,11 @@ const SOCIALS = [
     label: 'GitHub',
     href: 'https://github.com/alieldaoushyuci',
     Icon: GitHubIcon,
+  },
+  {
+    label: 'X',
+    href: 'https://x.com/ali_eldaoushy',
+    Icon: XIcon,
   },
   {
     label: 'Substack',
