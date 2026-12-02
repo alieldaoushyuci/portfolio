@@ -437,10 +437,6 @@ export default function Involvement() {
               <li>
                 Network with members and the broader AI safety community
               </li>
-              <li>
-                Work with the group on possible solutions to the problems the
-                field is facing
-              </li>
             </ul>
           </div>
         </div>
