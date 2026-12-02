@@ -51,6 +51,9 @@ export default function Home() {
             pursuits that shape how I move through the world.
           </p>
           <SocialNotes />
+          <p className="hero-bio">
+            <a href="https://cal.com/alieldaoushy">Schedule a chat</a>
+          </p>
         </div>
       </section>
 

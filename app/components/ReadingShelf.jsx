@@ -20,8 +20,16 @@ const BOOKS = {
       author: 'Friedrich Nietzsche',
       cover: 'https://images.penguinrandomhouse.com/cover/9780394704371',
     },
+    {
+      title: 'The Creative Act: A Way of Being',
+      author: 'Rick Rubin',
+      cover: 'https://images.penguinrandomhouse.com/cover/9780593652886',
+    },
   ],
   planned: [
+    {
+      title: 'How to Be Weird: An Autistic’s Guide',
+    },
     {
       title: "The World's Religions",
       author: 'Huston Smith',
