@@ -16,9 +16,9 @@ const BOOKS = {
       cover: '/books/musicophilia.jpg',
     },
     {
-      title: 'The Untethered Soul',
-      author: 'Michael A. Singer',
-      cover: 'https://covers.openlibrary.org/b/isbn/9781572245372-L.jpg',
+      title: 'The Will to Power',
+      author: 'Friedrich Nietzsche',
+      cover: 'https://images.penguinrandomhouse.com/cover/9780394704371',
     },
   ],
   planned: [
@@ -44,6 +44,11 @@ const BOOKS = {
     },
   ],
   finished: [
+    {
+      title: 'The Untethered Soul',
+      author: 'Michael A. Singer',
+      cover: 'https://covers.openlibrary.org/b/isbn/9781572245372-L.jpg',
+    },
     {
       title: "Man's Search for Meaning",
       author: 'Viktor E. Frankl',

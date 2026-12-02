@@ -406,7 +406,7 @@ export default function Involvement() {
         <details className="entry platform field-context">
           <summary className="group-label">
             <span>
-              <span>Field Context</span>
+              <span className="who field-context-title">Field Context</span>
               <span className="field-context-description">
                 A collection of articles, research, and resources exploring AI safety.
               </span>

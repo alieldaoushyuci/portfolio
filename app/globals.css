@@ -762,7 +762,8 @@ article a:hover {
   text-decoration: none;
 }
 
-article h2 {
+article h2,
+.entries .field-context-title {
   font-family: var(--ser), Georgia, serif;
   font-size: 1.5rem;
   font-weight: 400;
@@ -774,6 +775,10 @@ article h2 {
 
 article h2:first-child {
   margin-top: 0;
+}
+
+.entries .field-context-title {
+  text-transform: none;
 }
 
 .entries {
