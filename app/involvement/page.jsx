@@ -403,7 +403,7 @@ export default function Involvement() {
           </p>
         </section>
 
-        <details className="platform field-context">
+        <details className="entry platform field-context">
           <summary className="group-label">
             <span>
               <span>Field Context</span>
