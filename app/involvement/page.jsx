@@ -495,6 +495,21 @@ export default function Involvement() {
           </div>
         </div>
 
+        <div className="entry platform" id="giving-what-we-can">
+          <h2 className="who">
+            10% Pledge #11840 <em>— Giving What We Can</em>
+          </h2>
+          <p className="when">November 2026 – Present</p>
+          <div className="body">
+            <ul>
+              <li>
+                Committed to donating 10% of lifetime income to charitable
+                organizations
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <div className="entry platform" id="private-tutor">
           <h2 className="who">
             Private Tutor <em>— Self-employed</em>
