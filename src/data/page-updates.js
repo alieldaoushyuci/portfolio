@@ -1,11 +1,11 @@
 // Last substantive page content/interaction edit, in America/Los_Angeles.
 // Shared styling, builds, and corrections to this footer do not reset dates.
 export const PAGE_UPDATES = {
-  '/': '2026-12-02',
+  '/': '2026-12-04',
   '/about': '2026-12-02',
   '/education': '2026-10-13',
   '/experience': '2026-11-13',
-  '/involvement': '2026-12-03',
+  '/involvement': '2026-12-04',
   '/projects': '2026-10-06',
-  '/skills': '2026-11-02',
+  '/skills': '2026-12-04',
 };

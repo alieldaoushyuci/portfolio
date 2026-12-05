@@ -1,7 +1,7 @@
 import SectionHeader from '../components/SectionHeader';
 import { pageMetadata } from '../../src/data/seo';
 
-export const metadata = pageMetadata("Involvement", "Ali Eldaoushy's involvement in AI Safety at UCI, student organizations, and the AI safety field.", '/involvement');
+export const metadata = pageMetadata("Involvement", "Ali Eldaoushy's involvement in AI Safety Collective at Irvine, student organizations, and the AI safety field.", '/involvement');
 import FieldContextDeck from '../components/FieldContextDeck';
 
 const FIELD_CONTEXT = [
@@ -419,7 +419,7 @@ export default function Involvement() {
 
         <div className="entry platform" id="ai-safety-uci">
           <h2 className="who">
-            Board Member <em>— AI Safety at UCI</em>
+            Board Member <em>— <a href="https://aisafetyuci.org/team">AI Safety Collective at Irvine</a></em>
           </h2>
           <p className="when">November 18, 2026 – Present</p>
           <div className="body">
