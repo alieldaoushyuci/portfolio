@@ -9,7 +9,7 @@ export const career = [
   {
     id: 'ai-safety-uci-board',
     kind: 'involvement',
-    title: 'Board Member',
+    title: 'Executive Board Member (Policy Fellowship Lead)',
     org: 'AI Safety Collective at Irvine',
     start: '2026-11-18',
     date: 'Nov 18, 2026',

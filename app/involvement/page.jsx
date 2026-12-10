@@ -419,7 +419,7 @@ export default function Involvement() {
 
         <div className="entry platform" id="ai-safety-uci">
           <h2 className="who">
-            Board Member <em>— <a href="https://aisafetyuci.org/team">AI Safety Collective at Irvine</a></em>
+            Executive Board Member (Policy Fellowship Lead) <em>— <a href="https://aisafetyuci.org/team">AI Safety Collective at Irvine</a></em>
           </h2>
           <p className="when">November 18, 2026 – Present</p>
           <div className="body">
