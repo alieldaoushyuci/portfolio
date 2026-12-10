@@ -389,7 +389,7 @@ export default function Involvement() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              What Should a Transparency Mandate Require?
+              What Should a Transparency Mandate Actually Require?
             </a>
           </p>
           <p className="interest-link">
