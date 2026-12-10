@@ -380,7 +380,7 @@ export default function Involvement() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              How Can California Steer the Race?
+              How Can California Steer the AI Race?
             </a>
           </p>
           <p className="interest-link">

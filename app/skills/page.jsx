@@ -78,17 +78,17 @@ export default function Skills() {
             <ul className="cert-list">
               <li>
                 <a href="https://bluedot.org/certification?id=recaN3srSWUI3azh5" target="_blank" rel="noopener noreferrer">
-                  Frontier AI Governance (BlueDot Foundation)
+                  Frontier AI Governance (BlueDot)
                 </a>
               </li>
               <li>
                 <a href="https://bluedot.org/certification?id=recmFoIEJHS5bT05X" target="_blank" rel="noopener noreferrer">
-                  AGI Strategy (BlueDot Foundation)
+                  AGI Strategy (BlueDot)
                 </a>
               </li>
               <li>
                 <a href="https://bluedot.org/certification?id=recmIdDC681FaWKcr" target="_blank" rel="noopener noreferrer">
-                  Future of AI (BlueDot Foundation)
+                  Future of AI (BlueDot)
                 </a>
               </li>
               <li>Networking and Cybersecurity (William S. Hart District)</li>

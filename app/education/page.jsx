@@ -14,7 +14,7 @@ export default function Education() {
           <div className="degree-copy">
             <h2 className="who">University of California, Irvine</h2>
             <p className="meta">
-              Bachelor of Science in Computer Science; Specialization in
+              Bachelor of Science in Computer Science with a specialization in
               Intelligent Systems
             </p>
             <p className="meta">GPA: 3.74</p>
@@ -30,6 +30,16 @@ export default function Education() {
             <li>Introduction to Artificial Intelligence</li>
             <li>Machine Learning and Data Mining</li>
             <li>Software Libraries and Networks</li>
+          </ul>
+        </div>
+
+        <div className="platform">
+          <p className="group-label">Extracurricular Activities</p>
+          <ul className="edu-list">
+            <li><a href="/involvement#ai-safety-uci">AI Safety Collective at Irvine</a></li>
+            <li>Blockchain at UCI</li>
+            <li>Campuswide Honors Collegium</li>
+            <li>ICS Student Council</li>
           </ul>
         </div>
 

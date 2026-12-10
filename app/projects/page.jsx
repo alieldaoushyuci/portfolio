@@ -8,9 +8,32 @@ export default function Projects() {
     <main>
       <SectionHeader slug="projects" />
       <article className="entries">
+        <div className="entry platform" id="ai-safety-governance-capstone">
+          <h2 className="who">AI Safety Governance Capstone</h2>
+          <p className="meta">AISCI Policy Fellowship Lead</p>
+          <p className="meta">November 2026 – Present</p>
+          <div className="body">
+            <ul>
+              <li>
+                Designed the curriculum for an eight-week frontier AI governance
+                fellowship consisting of 15+ students
+              </li>
+              <li>
+                Structured a capstone project in which fellows draft model AI
+                safety legislation through iterative risk-area amendments
+              </li>
+              <li>
+                Organize and lead weekly fellowship meetings, directing group
+                exercises and project updates
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <div className="entry platform" id="homepilot">
-          <h2 className="who">HomePilot – AI Powered Rental Copilot</h2>
+          <h2 className="who">HomePilot – AI-Powered Rental Copilot</h2>
           <p className="meta">February 2026 – March 2026</p>
+          <p className="meta">Groq, PostgreSQL, React, Supabase, TypeScript, Vercel</p>
           <div className="body">
             <ul>
               <li>
@@ -19,8 +42,8 @@ export default function Projects() {
                 users
               </li>
               <li>
-                Built a web-scraping pipeline using third-party APIs to parse data
-                into JSON with multi-layer extraction and in-memory implementation
+                Built a web-scraping pipeline that uses third-party APIs and
+                multilayer extraction to parse listing data into JSON in memory
               </li>
               <li>
                 Integrated Groq to generate listing-tailored cover letters,

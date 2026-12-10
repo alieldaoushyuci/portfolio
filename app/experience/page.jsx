@@ -16,13 +16,13 @@ export default function Experience() {
           <div className="body">
             <ul>
               <li>
-                Architecting cross-platform application that verifies contractor
+                Architecting a cross-platform application that verifies contractor
                 identity, insurance, and licenses before job-site entry
               </li>
               <li>
                 Led client requirements sessions with stakeholders and translated
-                business needs into scalable development milestones and designing
-                architecture accordingly
+                business needs into scalable development milestones and designed
+                the architecture accordingly
               </li>
               <li>
                 Implemented database authentication and row-level access policies,
@@ -30,7 +30,7 @@ export default function Experience() {
               </li>
               <li>
                 Integrated third-party APIs to validate credentials against live
-                sources, with expiration tracking and QR-code sharing of user
+                sources, with expiration tracking and QR code sharing of user
                 profiles
               </li>
             </ul>
@@ -46,7 +46,7 @@ export default function Experience() {
             <ul>
               <li>
                 Engineered end-to-end integration between back-end services and
-                front-end interfaces, establishing reliable data flow across the
+                front-end interfaces, establishing data flow across the
                 full stack
               </li>
               <li>
@@ -57,11 +57,11 @@ export default function Experience() {
               </li>
               <li>
                 Configured and deployed REST APIs to connect platform features
-                with external services, enabling seamless data exchange across
+                with external services, enabling data exchange across
                 systems
               </li>
               <li>
-                Diagnosed and resolved database issues including query
+                Diagnosed and resolved database issues, including query
                 inefficiencies and data integrity failures, restoring system
                 reliability
               </li>
@@ -72,7 +72,7 @@ export default function Experience() {
         <div className="entry platform" id="uci-oit">
           <h2 className="who">
             Software Development Intern{' '}
-            <em>— Office Of Information Technology, UC Irvine</em>
+            <em>— Office of Information Technology, UC Irvine</em>
           </h2>
           <p className="when">June 2025 – June 2026</p>
           <div className="body">
