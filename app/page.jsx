@@ -53,10 +53,6 @@ export default function Home() {
           <SocialNotes />
           <p className="hero-bio">
             <a href="https://cal.com/alieldaoushy">Schedule a chat</a>
-            {' · '}
-            <a href="/AliEldaoushyResume.pdf">View resume</a>
-            {' · '}
-            <a href="/AliEldaoushyResume.pdf" download>Download resume</a>
           </p>
         </div>
       </section>
