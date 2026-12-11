@@ -3,9 +3,8 @@
 export const PAGE_UPDATES = {
   '/': '2026-12-09',
   '/about': '2026-12-02',
-  '/education': '2026-12-09',
+  '/education': '2026-12-11',
   '/experience': '2026-12-09',
   '/involvement': '2026-12-09',
   '/projects': '2026-12-09',
-  '/skills': '2026-12-09',
 };

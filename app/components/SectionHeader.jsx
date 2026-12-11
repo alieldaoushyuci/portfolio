@@ -11,7 +11,6 @@ export default function SectionHeader({ slug }) {
       eyebrow: 'Organizations, extracurriculars, and field context',
     },
     projects: { title: 'Projects', eyebrow: "Some work that I'm proud of" },
-    skills: { title: 'Skills', eyebrow: 'Tools and concepts' },
   };
 
   const s = sections[slug];

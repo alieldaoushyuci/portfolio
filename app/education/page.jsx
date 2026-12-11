@@ -1,7 +1,7 @@
 import SectionHeader from '../components/SectionHeader';
 import { pageMetadata } from '../../src/data/seo';
 
-export const metadata = pageMetadata("Education", "Ali Eldaoushy's computer science education, coursework, and honors at the University of California, Irvine.", '/education');
+export const metadata = pageMetadata("Education", "Ali Eldaoushy's computer science education, coursework, honors, and certifications at the University of California, Irvine.", '/education');
 import DegreeProgress from '../components/DegreeProgress';
 
 export default function Education() {
@@ -48,6 +48,28 @@ export default function Education() {
           <ul className="edu-list">
             <li>Campuswide Honors Collegium</li>
             <li>Dean&apos;s List</li>
+          </ul>
+        </div>
+
+        <div className="platform">
+          <h2 className="group-label">Certifications</h2>
+          <ul className="edu-list">
+            <li>
+              <a href="https://bluedot.org/certification?id=recaN3srSWUI3azh5" target="_blank" rel="noopener noreferrer">
+                Frontier AI Governance (BlueDot)
+              </a>
+            </li>
+            <li>
+              <a href="https://bluedot.org/certification?id=recmFoIEJHS5bT05X" target="_blank" rel="noopener noreferrer">
+                AGI Strategy (BlueDot)
+              </a>
+            </li>
+            <li>
+              <a href="https://bluedot.org/certification?id=recmIdDC681FaWKcr" target="_blank" rel="noopener noreferrer">
+                Future of AI (BlueDot)
+              </a>
+            </li>
+            <li>Networking and Cybersecurity (William S. Hart District)</li>
           </ul>
         </div>
       </article>

@@ -10,7 +10,6 @@ const PAGE_MARKS = {
   '/experience': { label: 'Experience', angle: 135 },
   '/involvement': { label: 'Involvement', angle: 180 },
   '/projects': { label: 'Projects', angle: 225 },
-  '/skills': { label: 'Skills', angle: 270 },
 };
 
 const ABOUT_SECTIONS = [

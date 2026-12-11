@@ -10,7 +10,6 @@ const sections = [
   { slug: '/experience', title: 'Experience' },
   { slug: '/involvement', title: 'Involvement' },
   { slug: '/projects', title: 'Projects' },
-  { slug: '/skills', title: 'Skills' },
 ];
 
 export default function Header() {
