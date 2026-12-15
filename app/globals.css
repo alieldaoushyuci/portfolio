@@ -1115,6 +1115,8 @@ article h2:first-child {
 
 .career-list {
   --month: 9px;
+  --career-date-width: 116px;
+  --career-dot-width: 28px;
   list-style: none;
   margin: 4px 0 0;
   padding: 0 0 10px;
@@ -1126,7 +1128,7 @@ article h2:first-child {
   position: absolute;
   top: 10px;
   bottom: 0;
-  left: 84px;
+  left: calc(var(--career-date-width) + var(--career-dot-width) / 2);
   width: 1px;
   background: linear-gradient(
     to bottom,
@@ -1143,7 +1145,7 @@ article h2:first-child {
 
 .career-year {
   display: grid;
-  grid-template-columns: 70px 28px minmax(0, 1fr);
+  grid-template-columns: var(--career-date-width) var(--career-dot-width) minmax(0, 1fr);
   align-items: center;
   margin-top: calc(var(--gap, 0) * var(--month) + 14px);
   padding: 4px 0 2px;
@@ -1185,7 +1187,7 @@ a.career-link {
 
 .career-link {
   display: grid;
-  grid-template-columns: 70px 28px minmax(0, 1fr) auto;
+  grid-template-columns: var(--career-date-width) var(--career-dot-width) minmax(0, 1fr) auto;
   align-items: center;
   padding: 8px 10px 8px 0;
   border-radius: 8px;
@@ -1209,10 +1211,10 @@ a.career-link {
 .career-date {
   font-family: var(--sans), system-ui, sans-serif;
   font-size: 0.7rem;
-  letter-spacing: 1.2px;
+  letter-spacing: 0.35px;
   text-transform: uppercase;
   color: var(--platform-muted);
-  white-space: normal;
+  white-space: nowrap;
 }
 
 .career-dot {
@@ -1313,18 +1315,12 @@ a.career-link {
 
   .career-list {
     --month: 6px;
-  }
-
-  .career-list::before {
-    left: 71px;
-  }
-
-  .career-year {
-    grid-template-columns: 60px 22px minmax(0, 1fr);
+    --career-date-width: 106px;
+    --career-dot-width: 22px;
   }
 
   .career-link {
-    grid-template-columns: 60px 22px minmax(0, 1fr);
+    grid-template-columns: var(--career-date-width) var(--career-dot-width) minmax(0, 1fr);
     align-items: start;
   }
 

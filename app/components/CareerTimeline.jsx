@@ -5,15 +5,15 @@ const MAX_GAP_MONTHS = 8;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-function formatDate({ start, end }) {
+function formatDate({ start, end, showEnd = true }) {
   const [startYear, startMonth] = start.split('-');
   const first = MONTHS[Number(startMonth) - 1];
-  if (!end || end === 'present') return first;
+  if (!showEnd || !end || end === 'present') return first;
   const [endYear, endMonth] = end.split('-');
   const last = MONTHS[Number(endMonth) - 1];
   return startYear === endYear
     ? `${first} – ${last}`
-    : `${first} ${startYear} – ${last} ${endYear}`;
+    : `${first} ’${startYear.slice(-2)} – ${last} ’${endYear.slice(-2)}`;
 }
 
 function monthIndex(start) {

@@ -35,6 +35,7 @@ export const career = [
   },
   {
     id: 'ai-safety-uci',
+    showEnd: false,
     kind: 'involvement',
     title: 'Member',
     org: 'AI Safety Collective at Irvine',
