@@ -441,6 +441,26 @@ export default function Involvement() {
           </div>
         </div>
 
+        <div className="entry platform" id="kairos-action-chapter">
+          <h2 className="who">
+            Vice President <em>— Kairos Action Chapter</em>
+          </h2>
+          <p className="when">December 2026 – Present</p>
+          <div className="body">
+            <ul>
+              <li>Mobilize campus advocacy for California AI safety legislation.</li>
+              <li>
+                Coordinate outreach and create presentations for students and
+                other community audiences.
+              </li>
+              <li>
+                Organize and lead in-person meetings with legislators about
+                relevant bills.
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <div className="entry platform" id="triathlon-club">
           <h2 className="who">
             Competitive Member <em>— Triathlon Club at UCI</em>
