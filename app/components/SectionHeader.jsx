@@ -2,13 +2,13 @@ export default function SectionHeader({ slug }) {
   const sections = {
     about: {
       title: 'About',
-      eyebrow: "My pursuits, hobbies, and interests that don't show up on a resume",
+      eyebrow: 'Hobbies and interests',
     },
     education: { title: 'Education', eyebrow: 'Degree and coursework' },
     experience: { title: 'Experience', eyebrow: 'Jobs and internships' },
     involvement: {
       title: 'Involvement',
-      eyebrow: 'Organizations, extracurriculars, and field context',
+      eyebrow: 'Organizations and extracurriculars',
     },
     projects: { title: 'Projects', eyebrow: "Some work that I'm proud of" },
   };

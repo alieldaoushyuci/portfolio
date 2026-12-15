@@ -11,6 +11,11 @@ const TABS = [
 const BOOKS = {
   now: [
     {
+      title: 'The Stranger',
+      author: 'Albert Camus',
+      cover: 'https://images.penguinrandomhouse.com/cover/9780679720201',
+    },
+    {
       title: 'Musicophilia: Tales of Music and the Brain',
       author: 'Oliver Sacks',
       cover: '/books/musicophilia.jpg',
@@ -27,9 +32,6 @@ const BOOKS = {
     },
   ],
   planned: [
-    {
-      title: 'How to Be Weird: An Autistic’s Guide',
-    },
     {
       title: "The World's Religions",
       author: 'Huston Smith',

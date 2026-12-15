@@ -194,38 +194,6 @@ export default function About() {
               </a>
             </p>
           </div>
-          <p className="group-label interest-subhead">
-            Personal Involvement with Music
-          </p>
-          <p>
-            I&apos;d always been determined to learn how to play music
-            myself, and was always interested in the guitar when I was young.
-            Since I&apos;ve learned
-            it I&apos;ve been learning how to play the piano and use studio
-            tools to build and mix music.
-          </p>
-          <div className="platform">
-            <ul className="music-gallery">
-              <li className="music-gallery-item">
-                <div className="music-gallery-photo">
-                  <img
-                    src="/music/guitar-camping.png"
-                    alt="Playing acoustic guitar at a campsite"
-                    loading="lazy"
-                  />
-                </div>
-              </li>
-              <li className="music-gallery-item">
-                <div className="music-gallery-photo">
-                  <img
-                    src="/music/guitar-couch.png"
-                    alt="Playing guitar on the couch with family"
-                    loading="lazy"
-                  />
-                </div>
-              </li>
-            </ul>
-          </div>
         </section>
 
         <section className="interest" id="traveling">

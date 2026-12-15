@@ -34,24 +34,6 @@ export default function Education() {
         </div>
 
         <div className="platform">
-          <p className="group-label">Extracurricular Activities</p>
-          <ul className="edu-list">
-            <li><a href="/involvement#ai-safety-uci">AI Safety Collective at Irvine</a></li>
-            <li>Blockchain at UCI</li>
-            <li>Campuswide Honors Collegium</li>
-            <li>ICS Student Council</li>
-          </ul>
-        </div>
-
-        <div className="platform">
-          <p className="group-label">Honors</p>
-          <ul className="edu-list">
-            <li>Campuswide Honors Collegium</li>
-            <li>Dean&apos;s List</li>
-          </ul>
-        </div>
-
-        <div className="platform">
           <h2 className="group-label">Certifications</h2>
           <ul className="edu-list">
             <li>
@@ -70,6 +52,14 @@ export default function Education() {
               </a>
             </li>
             <li>Networking and Cybersecurity (William S. Hart District)</li>
+          </ul>
+        </div>
+
+        <div className="platform">
+          <p className="group-label">Honors</p>
+          <ul className="edu-list">
+            <li>Campuswide Honors Collegium</li>
+            <li>Dean&apos;s List</li>
           </ul>
         </div>
       </article>
