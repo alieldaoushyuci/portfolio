@@ -3,7 +3,10 @@ import { career, KIND_LABEL } from '@/data/career';
 
 const MAX_GAP_MONTHS = 8;
 
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTHS = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
 
 function formatDate({ start, end, showEnd = true }) {
   const [startYear, startMonth] = start.split('-');
@@ -13,7 +16,7 @@ function formatDate({ start, end, showEnd = true }) {
   const last = MONTHS[Number(endMonth) - 1];
   return startYear === endYear
     ? `${first} – ${last}`
-    : `${first} ’${startYear.slice(-2)} – ${last} ’${endYear.slice(-2)}`;
+    : `${first} – ${last} ’${endYear.slice(-2)}`;
 }
 
 function monthIndex(start) {
