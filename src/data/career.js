@@ -12,7 +12,7 @@ export const career = [
     title: 'Vice President',
     org: 'Kairos Action Chapter',
     start: '2026-12',
-    date: 'Dec 2026',
+    end: 'present',
     href: '/involvement#kairos-action-chapter',
   },
   {
@@ -20,8 +20,8 @@ export const career = [
     kind: 'involvement',
     title: 'Executive Board Member (Policy Fellowship Lead)',
     org: 'AI Safety Collective at Irvine',
-    start: '2026-11-18',
-    date: 'Nov 18, 2026',
+    start: '2026-11',
+    end: 'present',
     href: '/involvement#ai-safety-uci',
   },
   {
@@ -30,7 +30,7 @@ export const career = [
     title: 'AI Safety Governance Capstone',
     org: 'AISCI Policy Fellowship Lead',
     start: '2026-11',
-    date: 'Nov 2026',
+    end: 'present',
     href: '/projects#ai-safety-governance-capstone',
   },
   {
@@ -39,7 +39,7 @@ export const career = [
     title: 'Member',
     org: 'AI Safety Collective at Irvine',
     start: '2026-09',
-    date: 'Sep–Nov 18, 2026',
+    end: '2026-11',
     href: '/involvement#ai-safety-uci',
   },
   {
@@ -48,7 +48,7 @@ export const career = [
     title: 'Competitive Member',
     org: 'Triathlon Club at UCI',
     start: '2026-09',
-    date: 'Sep 2026',
+    end: 'present',
     href: '/involvement#triathlon-club',
   },
   {
@@ -57,7 +57,7 @@ export const career = [
     title: 'Software Development Intern',
     org: 'Nomad eCommerce',
     start: '2026-03',
-    date: 'Mar–Nov 2026',
+    end: '2026-11',
     href: '/experience#nomad-ecommerce',
   },
   {
@@ -66,7 +66,7 @@ export const career = [
     title: 'HomePilot',
     org: 'AI-Powered Rental Copilot',
     start: '2026-02',
-    date: 'Feb 2026',
+    end: '2026-03',
     href: '/projects#homepilot',
   },
   {
@@ -75,7 +75,7 @@ export const career = [
     title: 'Full-Stack Software Engineer (Contract)',
     org: 'Pacific Coast Industrial Installers',
     start: '2025-11',
-    date: 'Nov 2025',
+    end: 'present',
     href: '/experience#pacific-coast-industrial',
   },
   {
@@ -84,7 +84,7 @@ export const career = [
     title: 'Agonus AI',
     org: 'AI-Based Crypto Trading Platform',
     start: '2025-09',
-    date: 'Sep 2025',
+    end: '2026-02',
     href: '/projects#agonus-ai',
   },
   {
@@ -93,7 +93,7 @@ export const career = [
     title: 'GRAMS',
     org: 'Graduate Academic Management System',
     start: '2025-06',
-    date: 'Jun 2025',
+    end: '2025-09',
     href: '/projects#grams',
   },
   {
@@ -102,7 +102,7 @@ export const career = [
     title: 'Software Development Intern',
     org: 'Office of Information Technology, UC Irvine',
     start: '2025-06',
-    date: 'Jun 2025',
+    end: '2026-06',
     href: '/experience#uci-oit',
   },
   {
@@ -111,7 +111,7 @@ export const career = [
     title: 'Data Management System',
     org: 'Personal project',
     start: '2025-04',
-    date: 'Apr 2025',
+    end: '2025-05',
     href: '/projects#data-management-system',
   },
   {
@@ -120,7 +120,7 @@ export const career = [
     title: 'Distributed Systems Simulation',
     org: 'Personal project',
     start: '2025-03',
-    date: 'Mar 2025',
+    end: '2025-04',
     href: '/projects#distributed-systems-simulation',
   },
   {
@@ -129,7 +129,7 @@ export const career = [
     title: 'Alumni Network & Scholarship Chairman',
     org: 'Sigma Pi Fraternity',
     start: '2025-01',
-    date: 'Jan 2025',
+    end: '2026-09',
     href: '/involvement#sigma-pi',
   },
   {
@@ -138,7 +138,6 @@ export const career = [
     title: 'Began B.S. in Computer Science',
     org: 'University of California, Irvine',
     start: '2024-09',
-    date: 'Sep 2024',
     href: '/education',
   },
   {
@@ -147,7 +146,7 @@ export const career = [
     title: 'Software Development Intern',
     org: 'Torpedo Labs',
     start: '2024-05',
-    date: 'May 2024',
+    end: '2024-09',
     href: '/experience#torpedo-labs',
   },
   {
@@ -156,7 +155,7 @@ export const career = [
     title: 'Private Tutor',
     org: 'Self-employed',
     start: '2023-08',
-    date: 'Aug 2023',
+    end: '2024-01',
     href: '/involvement#private-tutor',
   },
   {
@@ -165,7 +164,7 @@ export const career = [
     title: 'Courtesy Clerk',
     org: 'Vons',
     start: '2023-02',
-    date: 'Feb 2023',
+    end: '2023-07',
     href: '/involvement#vons',
   },
 ];

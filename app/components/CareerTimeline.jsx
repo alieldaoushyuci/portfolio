@@ -3,6 +3,19 @@ import { career, KIND_LABEL } from '@/data/career';
 
 const MAX_GAP_MONTHS = 8;
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+function formatDate({ start, end }) {
+  const [startYear, startMonth] = start.split('-');
+  const first = MONTHS[Number(startMonth) - 1];
+  if (!end || end === 'present') return first;
+  const [endYear, endMonth] = end.split('-');
+  const last = MONTHS[Number(endMonth) - 1];
+  return startYear === endYear
+    ? `${first} – ${last}`
+    : `${first} ${startYear} – ${last} ${endYear}`;
+}
+
 function monthIndex(start) {
   const [year, month] = start.split('-').map(Number);
   return year * 12 + month - 1;
@@ -61,7 +74,7 @@ export default function CareerTimeline() {
               style={{ '--gap': row.gap }}
             >
               <Link href={row.item.href} className="career-link">
-                <span className="career-date">{row.item.date}</span>
+                <span className="career-date">{formatDate(row.item)}</span>
                 <span className="career-dot" aria-hidden="true" />
                 <span className="career-text">
                   <span className="career-title">{row.item.title}</span>
