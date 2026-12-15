@@ -7,6 +7,15 @@ export const KIND_LABEL = {
 
 export const career = [
   {
+    id: 'kairos-action-chapter',
+    kind: 'involvement',
+    title: 'Vice President',
+    org: 'Kairos Action Chapter',
+    start: '2026-12',
+    date: 'Dec 2026',
+    href: '/involvement#kairos-action-chapter',
+  },
+  {
     id: 'ai-safety-uci-board',
     kind: 'involvement',
     title: 'Executive Board Member (Policy Fellowship Lead)',
