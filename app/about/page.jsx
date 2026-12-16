@@ -16,7 +16,7 @@ import {
 
 const albums = [
   {
-    title: 'Weird Fishes',
+    title: 'In Rainbows',
     artist: 'Radiohead',
     cover: '/albums/weird-fishes.jpg',
   },

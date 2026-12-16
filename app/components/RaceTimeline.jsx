@@ -27,11 +27,11 @@ const RACES = [
     href: 'https://newportdunes.californiatriathlon.org/',
   },
   {
-    id: 'texas',
-    name: 'IM 70.3 Texas',
-    dateLabel: 'Apr 4, 2027',
-    date: '2027-04-04',
-    href: 'https://www.ironman.com/races/im703-texas',
+    id: 'dallas-little-elm',
+    name: 'IRONMAN 70.3 Dallas–Little Elm',
+    dateLabel: 'Mar 14, 2027',
+    date: '2027-03-14',
+    href: 'https://www.discoverlittleelm.com/Events/IRONMAN-703',
   },
 ];
 
