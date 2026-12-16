@@ -4,13 +4,9 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
-const sections = [
-  { slug: '/about', title: 'About' },
-  { slug: '/education', title: 'Education' },
-  { slug: '/experience', title: 'Experience' },
-  { slug: '/involvement', title: 'Involvement' },
-  { slug: '/projects', title: 'Projects' },
-];
+import { SITE_NAVIGATION } from '../../src/data/navigation';
+
+const sections = SITE_NAVIGATION.slice(1);
 
 export default function Header() {
   const pathname = usePathname();

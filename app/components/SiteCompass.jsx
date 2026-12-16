@@ -3,14 +3,14 @@
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 
-const PAGE_MARKS = {
-  '/': { label: 'Home', angle: 0 },
-  '/about': { label: 'About', angle: 45 },
-  '/education': { label: 'Education', angle: 90 },
-  '/experience': { label: 'Experience', angle: 135 },
-  '/involvement': { label: 'Involvement', angle: 180 },
-  '/projects': { label: 'Projects', angle: 225 },
-};
+import { SITE_NAVIGATION } from '../../src/data/navigation';
+
+const PAGE_STEP = 360 / SITE_NAVIGATION.length;
+const PAGE_MARKS = Object.fromEntries(
+  SITE_NAVIGATION.map(({ slug, title }, index) => [
+    slug, { label: title, angle: index * PAGE_STEP },
+  ])
+);
 
 export default function SiteCompass() {
   const pathname = (usePathname() || '/').replace(/\/+$/, '') || '/';
@@ -49,7 +49,7 @@ export default function SiteCompass() {
       const next = index < 0 ? null : {
         id: sections[index].id,
         label: sections[index].label,
-        angle: sections.length === 1 ? 90 : 30 + index * 120 / (sections.length - 1),
+        angle: PAGE_MARKS[pathname].angle + (index + 1) * PAGE_STEP / (sections.length + 1),
       };
 
       setSection((prev) =>
