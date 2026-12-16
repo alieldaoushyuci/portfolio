@@ -88,7 +88,7 @@ export default function About() {
     <main className="about-page">
       <SectionHeader slug="about" />
       <article>
-        <section className="interest" id="fitness">
+        <section className="interest" id="fitness" data-compass-label="Fitness">
           <div className="interest-head">
             <span className="pixel-badge" aria-hidden="true">
               <IronmanPixel />
@@ -196,7 +196,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="interest" id="traveling">
+        <section className="interest" id="traveling" data-compass-label="Travel">
           <div className="interest-head">
             <span className="pixel-badge" aria-hidden="true">
               <TravelPixel />
@@ -244,7 +244,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="interest" id="other-pursuits">
+        <section className="interest" id="other-pursuits" data-compass-label="Pursuits">
           <div className="interest-head">
             <span className="pixel-badge" aria-hidden="true">
               <PursuitsPixel />
