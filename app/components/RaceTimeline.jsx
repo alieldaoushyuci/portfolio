@@ -31,7 +31,7 @@ const RACES = [
     name: 'IRONMAN 70.3 Dallas–Little Elm',
     dateLabel: 'Mar 14, 2027',
     date: '2027-03-14',
-    href: 'https://www.discoverlittleelm.com/Events/IRONMAN-703',
+    href: 'https://www.ironman.com/races/im703-dallas-little-elm',
   },
 ];
 
