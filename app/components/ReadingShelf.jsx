@@ -11,11 +11,6 @@ const TABS = [
 const BOOKS = {
   now: [
     {
-      title: 'The Stranger',
-      author: 'Albert Camus',
-      cover: 'https://images.penguinrandomhouse.com/cover/9780679720201',
-    },
-    {
       title: 'Musicophilia: Tales of Music and the Brain',
       author: 'Oliver Sacks',
       cover: '/books/musicophilia.jpg',
@@ -54,6 +49,21 @@ const BOOKS = {
     },
   ],
   finished: [
+    {
+      title: 'The Kite Runner',
+      author: 'Khaled Hosseini',
+      cover: 'https://images.penguinrandomhouse.com/cover/9781594631931',
+    },
+    {
+      title: '1984',
+      author: 'George Orwell',
+      cover: 'https://images.penguinrandomhouse.com/cover/9780451524935',
+    },
+    {
+      title: 'The Stranger',
+      author: 'Albert Camus',
+      cover: 'https://images.penguinrandomhouse.com/cover/9780679720201',
+    },
     {
       title: 'The Untethered Soul',
       author: 'Michael A. Singer',
