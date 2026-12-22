@@ -150,22 +150,4 @@ export const career = [
     end: '2024-09',
     href: '/experience#torpedo-labs',
   },
-  {
-    id: 'private-tutor',
-    kind: 'involvement',
-    title: 'Private Tutor',
-    org: 'Self-employed',
-    start: '2023-08',
-    end: '2024-01',
-    href: '/involvement#private-tutor',
-  },
-  {
-    id: 'vons',
-    kind: 'involvement',
-    title: 'Courtesy Clerk',
-    org: 'Vons',
-    start: '2023-02',
-    end: '2023-07',
-    href: '/involvement#vons',
-  },
 ];
