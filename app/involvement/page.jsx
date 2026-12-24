@@ -376,6 +376,15 @@ export default function Involvement() {
           <h2 className="who" id="writing-heading">Writing</h2>
           <p className="interest-link">
             <a
+              href="https://substack.com/home/post/p-230817681"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Let Safety Catch Up
+            </a>
+          </p>
+          <p className="interest-link">
+            <a
               href="https://alieldaoushy.substack.com/p/how-can-california-steer-the-race?r=2xf1ok&utm_campaign=post-expanded-share&utm_medium=post%20viewer"
               target="_blank"
               rel="noopener noreferrer"

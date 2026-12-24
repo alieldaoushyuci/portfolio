@@ -5,6 +5,6 @@ export const PAGE_UPDATES = {
   '/about': '2026-12-18',
   '/education': '2026-12-15',
   '/experience': '2026-12-09',
-  '/involvement': '2026-12-22',
+  '/involvement': '2026-12-24',
   '/projects': '2026-12-09',
 };
