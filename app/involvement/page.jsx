@@ -6,6 +6,14 @@ import FieldContextDeck from '../components/FieldContextDeck';
 
 const FIELD_CONTEXT = [
   {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "href": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "href": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  },
+  {
     "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
     "href": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
   },
