@@ -6,6 +6,14 @@ import FieldContextDeck from '../components/FieldContextDeck';
 
 const FIELD_CONTEXT = [
   {
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "href": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+    "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+    "href": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
     "title": "A National Center for Advanced AI Reliability and Security (FAS)",
     "href": "https://fas.org/publication/a-national-center-for-advanced-ai-reliability-and-security/"
   },
