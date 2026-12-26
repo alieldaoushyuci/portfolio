@@ -61,7 +61,7 @@ export default function Home() {
               <li>Organizing legislative advocacy through the <a href="/involvement#kairos-action-chapter">Irvine Action Chapter</a>.</li>
               <li><a href="/involvement#writing">Writing</a> about AI safety policy and governance.</li>
             </ul>
-            <p className="hero-focus-experience">Experience at <a href="/experience#uci-oit">OIT</a>, <a href="/experience#pacific-coast-industrial">PCII</a>, and <a href="/experience#nomad-ecommerce">Nomad</a>.</p>
+            <p className="hero-focus-experience">Experience at <a href="/experience#pacific-coast-industrial">PCII</a>, <a href="/experience#nomad-ecommerce">Nomad</a>, and <a href="/experience#uci-oit">OIT</a>.</p>
           </section>
         </div>
       </section>
