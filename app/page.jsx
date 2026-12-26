@@ -50,19 +50,19 @@ export default function Home() {
             cover the work I&apos;ve done, but also the interests, habits, and
             pursuits that shape how I move through the world.
           </p>
-          <section className="hero-focus hero-bio" aria-labelledby="current-focus-heading">
-            <h2 className="eyebrow" id="current-focus-heading">Current Focus</h2>
+          <SocialNotes />
+          <p className="hero-bio">
+            <a href="https://cal.com/alieldaoushy">Schedule a chat</a>
+          </p>
+          <section className="hero-focus hero-bio" aria-labelledby="at-a-glance-heading">
+            <h2 className="eyebrow" id="at-a-glance-heading">At a Glance</h2>
             <ul>
               <li>Leading UCI’s AI Safety <a href="/involvement#ai-safety-uci">Policy Fellowship</a>.</li>
               <li>Organizing legislative advocacy through the <a href="/involvement#kairos-action-chapter">Irvine Action Chapter</a>.</li>
               <li><a href="/involvement#writing">Writing</a> about AI safety policy and governance.</li>
             </ul>
-            <p className="hero-focus-experience">Experience at <a href="/experience#uci-oit">OIT</a>, <a href="/experience#pacific-coast-industrial">PCII</a>, and <a href="/experience#nomad-ecommerce">NOmad</a>.</p>
+            <p className="hero-focus-experience">Experience at <a href="/experience#uci-oit">OIT</a>, <a href="/experience#pacific-coast-industrial">PCII</a>, and <a href="/experience#nomad-ecommerce">Nomad</a>.</p>
           </section>
-          <SocialNotes />
-          <p className="hero-bio">
-            <a href="https://cal.com/alieldaoushy">Schedule a chat</a>
-          </p>
         </div>
       </section>
 
