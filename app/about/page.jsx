@@ -96,7 +96,7 @@ export default function About() {
             <h3>Health &amp; Fitness</h3>
           </div>
           <p>
-            My whole life I grew up playing sports, having stints in soccer,
+            I&apos;ve spent my whole life playing sports, having stints in soccer,
             swimming, tae kwon do, gymnastics and more. When I got to college I
             really began to enjoy more individual sports, and eventually
             completed my first half marathon in June of my second year. Since
