@@ -442,6 +442,26 @@ export default function Involvement() {
           <FieldContextDeck items={FIELD_CONTEXT} />
         </details>
 
+        <div className="entry platform" id="kairos-action-chapter">
+          <h2 className="who">
+            Vice President <em>— Irvine For Safe AI</em>
+          </h2>
+          <p className="when">December 2026 – Present</p>
+          <div className="body">
+            <ul>
+              <li>Mobilize campus advocacy for California AI safety legislation.</li>
+              <li>
+                Coordinate outreach and create presentations for students and
+                other community audiences.
+              </li>
+              <li>
+                Organize and lead in-person meetings with legislators about
+                relevant bills.
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <div className="entry platform" id="ai-safety-uci">
           <h2 className="who">
             Executive Board Member (Policy Fellowship Lead) <em>— <a href="https://aisafetyuci.org/team">AI Safety Collective at Irvine</a></em>
@@ -461,26 +481,6 @@ export default function Involvement() {
               </li>
               <li>
                 Network with members and the broader AI safety community
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="entry platform" id="kairos-action-chapter">
-          <h2 className="who">
-            Vice President <em>— Irvine For Safe AI</em>
-          </h2>
-          <p className="when">December 2026 – Present</p>
-          <div className="body">
-            <ul>
-              <li>Mobilize campus advocacy for California AI safety legislation.</li>
-              <li>
-                Coordinate outreach and create presentations for students and
-                other community audiences.
-              </li>
-              <li>
-                Organize and lead in-person meetings with legislators about
-                relevant bills.
               </li>
             </ul>
           </div>
