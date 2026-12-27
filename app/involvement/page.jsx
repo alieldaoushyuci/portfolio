@@ -466,7 +466,7 @@ export default function Involvement() {
           <h2 className="who">
             Executive Board Member (Policy Fellowship Lead) <em>— <a href="https://aisafetyuci.org/team">AI Safety Collective at Irvine</a></em>
           </h2>
-          <p className="when">November 18, 2026 – Present</p>
+          <p className="when">November 2026 – Present</p>
           <div className="body">
             <ul>
               <li>
