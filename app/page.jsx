@@ -58,7 +58,7 @@ export default function Home() {
             <h2 className="eyebrow" id="at-a-glance-heading">At a Glance</h2>
             <ul>
               <li>Leading UCI’s AI Safety <a href="/involvement#ai-safety-uci">Policy Fellowship</a>.</li>
-              <li>Organizing legislative advocacy through the <a href="/involvement#kairos-action-chapter">Irvine Action Chapter</a>.</li>
+              <li>Organizing legislative advocacy through the <a href="/involvement#kairos-action-chapter">Irvine For Safe AI</a>.</li>
               <li><a href="/involvement#writing">Writing</a> about AI safety policy and governance.</li>
             </ul>
             <p className="hero-focus-experience">Experience at <a href="/experience#pacific-coast-industrial">PCII</a>, <a href="/experience#nomad-ecommerce">Nomad</a>, and <a href="/experience#uci-oit">OIT</a>.</p>

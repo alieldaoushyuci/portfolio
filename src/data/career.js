@@ -10,7 +10,7 @@ export const career = [
     id: 'kairos-action-chapter',
     kind: 'involvement',
     title: 'Vice President',
-    org: 'Kairos Action Chapter',
+    org: 'Irvine For Safe AI',
     start: '2026-12',
     end: 'present',
     href: '/involvement#kairos-action-chapter',

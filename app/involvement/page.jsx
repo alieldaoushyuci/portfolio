@@ -468,7 +468,7 @@ export default function Involvement() {
 
         <div className="entry platform" id="kairos-action-chapter">
           <h2 className="who">
-            Vice President <em>— Kairos Action Chapter</em>
+            Vice President <em>— Irvine For Safe AI</em>
           </h2>
           <p className="when">December 2026 – Present</p>
           <div className="body">
