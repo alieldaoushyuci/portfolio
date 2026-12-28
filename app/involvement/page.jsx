@@ -6,6 +6,22 @@ import FieldContextDeck from '../components/FieldContextDeck';
 
 const FIELD_CONTEXT = [
   {
+    "title": "Traditional university AIS group strategy is looking worse",
+    "href": "https://forum.effectivealtruism.org/posts/XrKKwQACapDiKhBZZ/traditional-university-ais-group-strategy-is-looking-worse"
+  },
+  {
+    "title": "Orienting to 1 year AGI timelines",
+    "href": "https://www.lesswrong.com/posts/biFHYdJnMSCmW9Xou/orienting-to-1-year-agi-timelines"
+  },
+  {
+    "title": "What I want you to do when I tell you to “think about your theory of change more carefully”",
+    "href": "https://forum.effectivealtruism.org/posts/JyGrLbcFbouCAPBH4/what-i-want-you-to-do-when-i-tell-you-to-think-about-your"
+  },
+  {
+    "title": "RTFB: California Bills AB 1 and SB 27",
+    "href": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
+  },
+  {
     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
     "href": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
   },
